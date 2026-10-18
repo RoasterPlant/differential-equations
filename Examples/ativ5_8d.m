@@ -6,7 +6,7 @@ function u = u_true(t)
     u = [-sin(2 * t) + t.^2 - 3; -2 * (cos(2 * t) - t); 4 * sin(2 * t) + 2];
 end
 
-n = 6;
+n = 10;
 epsilon = logspace(1 - n, 0, n);
 errors = zeros(3, n);
 evaluations = zeros(n, 1);
